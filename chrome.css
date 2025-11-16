@@ -1,0 +1,10 @@
+/*********** Ghost unloaded tabs ***********/
+:root {
+  --ghost-filter: grayscale(80%);
+  --ghost-opacity: 0.5;
+}
+
+.tabbrowser-tab[pending="true"] {
+  filter: var(--ghost-filter);
+  opacity: var(--ghost-opacity);
+}
